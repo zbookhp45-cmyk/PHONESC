@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHONESC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="intro" id="introScreen">
+        <h1>PHONE <span>SC</span></h1>
+        <div class="load">
+            <div id="progressBar"></div>
+        </div>
+        <h2><span id="counter">0</span>%</h2>
+        <button id="skipButton">Skip Intro <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+
+    <header class="header">
+        <div class="wrap head">
+            <a href="#" class="logo">PHONE<span>SC.</span></a>
+
+            <nav class="nav" id="navbar">
+                <a href="#home">Home</a>
+                <a href="#phones">Phones</a>
+                <a href="#brands">Brands</a>
+                <a href="#about">About</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="actions">
+                <button class="icon" id="themeButton"><i class="fa-solid fa-moon"></i></button>
+                <button class="bag" id="openCart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Bag</span>
+                    <b id="cartCount">0</b>
+                </button>
+                <button class="icon menu" id="menuButton"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="wrap hero-content">
+                <p class="tag"><span></span> PREMIUM SMARTPHONE STORE</p>
+                <h1>Technology<br>meets <span>your style.</span></h1>
+                <p class="hero-text">Discover the latest smartphones. Find your perfect device and experience technology in a new way.</p>
+                <div class="buttons">
+                    <a href="#phones" class="btn">Explore Phones <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#about" class="btn second">Discover More</a>
+                </div>
+                <div class="stats">
+                    <div><h3>12+</h3><p>Smartphones</p></div>
+                    <div><h3>5K+</h3><p>Happy Customers</p></div>
+                    <div><h3>100%</h3><p>Quality</p></div>
+                </div>
+            </div>
+            <div class="hero-note">NEW GENERATION <span>2026</span></div>
+        </section>
+
+        <section class="brands section" id="brands">
+            <div class="wrap">
+                <p class="small-title">OUR PARTNERS</p>
+                <div class="brand-list">
+                    <span>APPLE</span>
+                    <span>SAMSUNG</span>
+                    <span>XIAOMI</span>
+                    <span>GOOGLE</span>
+                    <span>ONEPLUS</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="phones section" id="phones">
+            <div class="wrap">
+                <div class="heading">
+                    <div>
+                        <p class="small-title">OUR COLLECTION</p>
+                        <h2>Find your <span>phone.</span></h2>
+                    </div>
+                    <p>Choose from our premium smartphone collection.</p>
+                </div>
+
+                <div class="filters">
+                    <div class="filter-list" id="filterList">
+                        <button class="filter active" data-brand="All">All Phones</button>
+                        <button class="filter" data-brand="Apple">Apple</button>
+                        <button class="filter" data-brand="Samsung">Samsung</button>
+                        <button class="filter" data-brand="Xiaomi">Xiaomi</button>
+                        <button class="filter" data-brand="Google">Google</button>
+                        <button class="filter" data-brand="OnePlus">OnePlus</button>
+                    </div>
+                    <div class="search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="searchInput" placeholder="Search phones...">
+                    </div>
+                </div>
+
+                <div class="products" id="productsGrid"></div>
+                <p class="count"><span id="productCount">12</span> products available</p>
+            </div>
+        </section>
+
+        <section class="offer section" id="about">
+            <div class="wrap offer-box">
+                <div class="offer-info">
+                    <p class="small-title">WHY PHONE SC?</p>
+                    <h2>More than just<br>a <span>smartphone.</span></h2>
+                    <p>We bring together modern technology, trusted quality and a smooth shopping experience.</p>
+                    <a href="#contact" class="btn">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="offer-image">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1000&q=85" alt="Smartphone">
+                    <div class="image-label">PHONE SC <span>COLLECTION</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features section">
+            <div class="wrap">
+                <div class="heading">
+                    <div>
+                        <p class="small-title">OUR ADVANTAGES</p>
+                        <h2>Shopping made <span>easy.</span></h2>
+                    </div>
+                </div>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <h3>Fast Delivery</h3>
+                        <p>Get your new smartphone delivered quickly and safely.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h3>Trusted Quality</h3>
+                        <p>Carefully selected devices with reliable quality.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fa-solid fa-headset"></i>
+                        <h3>Good Support</h3>
+                        <p>Our team is ready to help you choose your device.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fa-solid fa-credit-card"></i>
+                        <h3>Easy Shopping</h3>
+                        <p>A simple and comfortable way to shop online.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews section" id="reviews">
+            <div class="wrap">
+                <div class="heading">
+                    <div>
+                        <p class="small-title">CUSTOMER STORIES</p>
+                        <h2>What people <span>say.</span></h2>
+                    </div>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review">
+                        <div class="person">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="Customer">
+                            <div><h3>Alex Morgan</h3><p>Customer</p></div>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p>Great experience! The phone quality is amazing and the website is very easy to use.</p>
+                    </div>
+                    <div class="review">
+                        <div class="person">
+                            <img src="https://i.pravatar.cc/100?img=47" alt="Customer">
+                            <div><h3>Sarah Wilson</h3><p>Customer</p></div>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p>Beautiful collection and very good service. I really enjoyed shopping here.</p>
+                    </div>
+                    <div class="review">
+                        <div class="person">
+                            <img src="https://i.pravatar.cc/100?img=33" alt="Customer">
+                            <div><h3>Daniel Smith</h3><p>Customer</p></div>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                        <p>Found exactly what I needed. Everything was simple, clear and professional.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="wrap contact-box">
+                <div>
+                    <p class="small-title">GET IN TOUCH</p>
+                    <h2>Let's talk<br>about <span>technology.</span></h2>
+                    <p>Have a question? Send us a message.</p>
+                </div>
+                <form class="form" id="contactForm">
+                    <input type="text" placeholder="Your name" required>
+                    <input type="email" placeholder="Your email" required>
+                    <textarea placeholder="Your message..." rows="5" required></textarea>
+                    <button class="btn" type="submit">Send Message <i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+          <footer class="footer">
+  <div class="footer_container">
+    <div class="footer_top">
+      <!-- 1-ustun: Brend va ijtimoiy tarmoqlar -->
+      <div class="footer_brand">
+        <a href="#" class="footer_logo">PHONE<span>SC.</span></a>
+        <p class="footer_desc">
+          Technology meets your style. Eng so‘nggi va ishonchli smartfonlar do‘koni.
+        </p>
+        <div class="footer_socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- 2-ustun: Tezkor havolalar -->
+      <div class="footer_links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#phones">Phones</a></li>
+          <li><a href="#brands">Brands</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+
+      <!-- 3-ustun: Brendlar -->
+      <div class="footer_links">
+        <h4>Top Brands</h4>
+        <ul>
+          <li><a href="#phones">Apple iPhone</a></li>
+          <li><a href="#phones">Samsung Galaxy</a></li>
+          <li><a href="#phones">Xiaomi</a></li>
+          <li><a href="#phones">Google Pixel</a></li>
+          <li><a href="#phones">OnePlus</a></li>
+        </ul>
+      </div>
+
+      <!-- 4-ustun: Aloqa ma'lumotlari -->
+      <div class="footer_contact">
+        <h4>Contact Info</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> Namangan, O‘zbekiston</li>
+          <li><i class="fa-solid fa-phone"></i> +998 94 484 15 11 </li>
+          <li><i class="fa-solid fa-envelope"></i> info@phonesc.uz</li>
+          <li><i class="fa-solid fa-clock"></i> EveryDay: 09:00 – 21:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Pastki qism: Copyright -->
+    <div class="footer_bottom">
+      <p>&copy; 2026 PHONE SC. All rights reserved.</p>
+      <div class="footer_legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <div class="overlay" id="cartOverlay"></div>
+    <aside class="cart" id="cartSidebar">
+        <div class="cart-head">
+            <h2>My Bag <span id="sidebarCount">0</span></h2>
+            <button class="icon" id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-bottom">
+            <div class="total"><span>Total</span><strong id="cartTotal">0 UZS</strong></div>
+            <button class="btn checkout" id="checkoutButton">Checkout <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i><span id="toastText">Added to bag</span></div>
+    <button class="top" id="backTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
